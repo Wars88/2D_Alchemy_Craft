@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba6f93e4dafa8fd4bac0461f136ce9ba, type: 3}
+  m_Name: Item9
+  m_EditorClassIdentifier: Assembly-CSharp::Won.ItemDataSO
+  ItemID: 9
+  ItemName: "\uACE0\uB300\uC758 \uC2DC\uACC4"
+  Tier: 9
+  Price: 40000
+  UpgradeCost: 10000
+  Description: "\uC78A\uD600\uC9C4 \uAE30\uC220\uB85C \uB9CC\uB4E4\uC5B4\uC9C4 \uC2DC\uACC4"
+  Icon: {fileID: 21300000, guid: 79801e8da05cbe04aa609ea5ec75c760, type: 3}
+  Prefab: {fileID: 1652143759095011289, guid: c3993f739a4f4234593c1b6408c08c91, type: 3}
+  SuccessRate: 8
+  PerfectBonus: 7
+  IndicatorSpeed: 1000

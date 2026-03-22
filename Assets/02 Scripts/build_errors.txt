@@ -1,0 +1,8 @@
+﻿C:\Users\user\OneDrive\諛뷀깢 ?붾㈃\Mobile\Assets\02 Scripts\Controller\SoundManager.cs(11,34): error CS0246: 'AudioCueEventChannelSO' ?뺤떇 ?먮뒗 ?ㅼ엫?ㅽ럹?댁뒪 ?대쫫??李얠쓣 ???놁뒿?덈떎. using 吏?쒕Ц ?먮뒗 ?댁뀍釉붾━ 李몄“媛 ?덈뒗吏 ?뺤씤?섏꽭?? [C:\Users\user\OneDrive\諛뷀깢 ?붾㈃\Mobile\Assembly-CSharp.csproj]
+C:\Users\user\OneDrive\諛뷀깢 ?붾㈃\Mobile\Assets\02 Scripts\Controller\SoundManager.cs(12,34): error CS0246: 'AudioCueEventChannelSO' ?뺤떇 ?먮뒗 ?ㅼ엫?ㅽ럹?댁뒪 ?대쫫??李얠쓣 ???놁뒿?덈떎. using 吏?쒕Ц ?먮뒗 ?댁뀍釉붾━ 李몄“媛 ?덈뒗吏 ?뺤씤?섏꽭?? [C:\Users\user\OneDrive\諛뷀깢 ?붾㈃\Mobile\Assembly-CSharp.csproj]
+
+鍮뚮뱶?섏? 紐삵뻽?듬땲??
+    寃쎄퀬 0媛?
+    ?ㅻ쪟 2媛?
+
+寃쎄낵 ?쒓컙: 00:00:01.92
